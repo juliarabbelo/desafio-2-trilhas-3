@@ -1,0 +1,219 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #292524;
+}
+
+/* Estrutura principal */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Coluna do formulário */
+.lado-formulario {
+  flex: 1;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 48px 40px;
+}
+
+.conteudo-formulario {
+  width: 100%;
+  max-width: 480px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #292524;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: #57534e;
+  line-height: 1.5;
+  margin-bottom: 32px;
+}
+
+h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #292524;
+  margin-bottom: 20px;
+}
+
+/* Campos do formulário */
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.campo label {
+  font-size: 13px;
+  color: #57534e;
+  margin-bottom: 6px;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #d6d3d1;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #292524;
+  background-color: #ffffff;
+  outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+  border-color: #2135a6;
+}
+
+/* Estilo de erro */
+.campo input.input-erro {
+  border: 1.5px solid #dc2626;
+}
+
+.mensagem-erro {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 6px;
+  min-height: 16px;
+}
+
+/* Checkbox dos termos */
+.campo-termos {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 24px 0 32px;
+}
+
+.campo-termos input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: #e43a12;
+  cursor: pointer;
+}
+
+.campo-termos label {
+  font-size: 13px;
+  color: #57534e;
+  line-height: 1.5;
+}
+
+.campo-termos a {
+  color: #e43a12;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Botões */
+.botoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+}
+
+.btn-cancelar,
+.btn-inscrever {
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-cancelar {
+  background-color: #ffffff;
+  color: #e43a12;
+  border: 1px solid #e43a12;
+}
+
+.btn-inscrever {
+  background-color: #e43a12;
+  color: #ffffff;
+  border: none;
+}
+
+/* Coluna da ilustração */
+.lado-ilustracao {
+  flex: 1;
+  background-color: #2135a6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.ilustracao {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin-bottom: 28px;
+}
+
+/* Logo inferior */
+.logo-trilhas {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #ffffff;
+}
+
+.marca-trilhas {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.divisor {
+  font-size: 24px;
+  opacity: 0.7;
+}
+
+.marca-inova {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.marca-inova small {
+  font-size: 10px;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+/* Responsivo para telas menores */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .lado-ilustracao {
+    padding: 40px 24px;
+  }
+
+  .ilustracao {
+    max-width: 320px;
+  }
+}
